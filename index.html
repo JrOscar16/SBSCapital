@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBS Capital Ltd - Acquiring Industrial & Construction Businesses in the UK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #ffffff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            padding: 30px 0;
+            border-bottom: 1px solid #e5e5e5;
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0f3460;
+            letter-spacing: -0.5px;
+        }
+
+        .cta-button {
+            background: #0f3460;
+            color: #ffffff;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .cta-button:hover {
+            background: #1a4a7a;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(15, 52, 96, 0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 0 120px;
+            background: linear-gradient(135deg, #0f3460 0%, #1a4a7a 100%);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 40px;
+            color: #e8f0f8;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+        }
+
+        .hero .cta-button {
+            background: #ffffff;
+            color: #0f3460;
+            font-size: 18px;
+            padding: 18px 40px;
+        }
+
+        .hero .cta-button:hover {
+            background: #f0f4f8;
+            color: #0f3460;
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 60px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 48px;
+            font-weight: 700;
+            color: #0f3460;
+            margin-bottom: 12px;
+        }
+
+        .stat-item p {
+            font-size: 18px;
+            color: #5a5a5a;
+            font-weight: 500;
+        }
+
+        /* Focus Section */
+        .focus {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 42px;
+            font-weight: 700;
+            color: #0f3460;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 20px;
+            color: #5a5a5a;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .focus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .focus-card {
+            padding: 40px;
+            background: #ffffff;
+            border: 2px solid #e5e5e5;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .focus-card:hover {
+            border-color: #0f3460;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .focus-card h3 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0f3460;
+            margin-bottom: 16px;
+        }
+
+        .focus-card p {
+            color: #5a5a5a;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* Value Section */
+        .value {
+            padding: 100px 0;
+            background: #f8f9fa;
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .value-item {
+            padding: 35px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .value-item h4 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0f3460;
+            margin-bottom: 12px;
+        }
+
+        .value-item p {
+            color: #5a5a5a;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #0f3460 0%, #1a4a7a 100%);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            letter-spacing: -0.5px;
+        }
+
+        .cta-section p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            color: #e8f0f8;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-section .cta-button {
+            background: #ffffff;
+            color: #0f3460;
+            font-size: 18px;
+            padding: 18px 40px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 60px 0 40px;
+            background: #0a1f3d;
+            color: #b8c5d6;
+            text-align: center;
+        }
+
+        .footer-content {
+            margin-bottom: 30px;
+        }
+
+        .footer-content h3 {
+            color: #ffffff;
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .footer-content p {
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #1a3a5a;
+            padding-top: 30px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .focus-grid,
+            .value-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">SBS Capital</div>
+                <a href="#contact" class="cta-button">Get In Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Building Britain's Industrial Future</h1>
+            <p>We acquire and grow established industrial and construction businesses across the United Kingdom</p>
+            <a href="#contact" class="cta-button">Start a Conversation</a>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>£10M+</h3>
+                    <p>Capital Deployed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>25+</h3>
+                    <p>Years Combined Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>UK Focused</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="focus">
+        <div class="container">
+            <h2 class="section-title">Our Focus</h2>
+            <p class="section-subtitle">We partner with owners of established industrial and construction businesses seeking succession, growth capital, or strategic exit opportunities.</p>
+
+            <div class="focus-grid">
+                <div class="focus-card">
+                    <h3>Industrial Manufacturing</h3>
+                    <p>We acquire businesses in precision engineering, fabrication, tooling, and specialised manufacturing with strong market positions and recurring revenue streams.</p>
+                </div>
+                <div class="focus-card">
+                    <h3>Construction Services</h3>
+                    <p>Our focus includes specialist contractors, civil engineering firms, and infrastructure services with proven track records and skilled workforces.</p>
+                </div>
+                <div class="focus-card">
+                    <h3>Building Products</h3>
+                    <p>We target suppliers and distributors of construction materials, components, and systems serving commercial and residential markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="value">
+        <div class="container">
+            <h2 class="section-title">Why Business Owners Choose Us</h2>
+            <p class="section-subtitle">We're more than capital. We're committed partners dedicated to preserving your legacy while driving sustainable growth.</p>
+
+            <div class="value-grid">
+                <div class="value-item">
+                    <h4>Speed & Certainty</h4>
+                    <p>Streamlined due diligence and decision-making ensures we move quickly when opportunities arise.</p>
+                </div>
+                <div class="value-item">
+                    <h4>Operational Excellence</h4>
+                    <p>We bring expertise in scaling operations, optimising supply chains, and implementing best practices.</p>
+                </div>
+                <div class="value-item">
+                    <h4>Legacy Preservation</h4>
+                    <p>Your company culture and workforce matter. We honour what you've built while planning for the future.</p>
+                </div>
+                <div class="value-item">
+                    <h4>Long-Term Vision</h4>
+                    <p>We invest for sustainable growth, not quick exits. Our timeline aligns with building enduring businesses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Ready to Explore Your Options?</h2>
+            <p>Whether you're considering succession planning or seeking a growth partner, we'd welcome a confidential conversation about your business.</p>
+            <a href="mailto:contact@sbscapital.co.uk" class="cta-button">contact@sbscapital.co.uk</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>SBS Capital Ltd</h3>
+                <p>Acquiring Industrial & Construction Businesses Across the UK</p>
+                <p>Email: contact@sbscapital.co.uk</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SBS Capital Ltd. All rights reserved. | Registered in England & Wales</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
